@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BildWelt AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✦ BildWelt AI</h1>
+    <p>Dein persönlicher KI-Bildgenerator</p>
+  </header>
+
+  <main>
+    <section id="login">
+      <h2>Willkommen bei BildWelt AI</h2>
+      <p>Bitte melde dich an.</p>
+      <input id="email" type="email" placeholder="E-Mail">
+      <input id="password" type="password" placeholder="Passwort">
+      <button onclick="login()">Anmelden</button>
+      <button onclick="register()">Konto erstellen</button>
+      <p id="message"></p>
+    </section>
+
+    <section id="generator" hidden>
+      <h2>Was möchtest du erstellen?</h2>
+      <textarea id="prompt" placeholder="Beschreibe dein Bild..."></textarea>
+      <button onclick="createImage()">✦ Bild erstellen</button>
+      <p id="status"></p>
+      <div id="result"></div>
+      <button onclick="logout()">Abmelden</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
